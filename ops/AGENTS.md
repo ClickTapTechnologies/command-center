@@ -17,6 +17,7 @@ Read ops/STATE.md next. Topic details are in ops/*.md. Update STATE.md when you 
 - Finish what you start; park new questions until the planned set is done.
 - Stop flagging when Pierre switches ideas.
 - Token efficiency: new task = new thread, resolve finished threads, ask coordinator or subagents for lookups, no overnight or parallel runs by default.
+- Pick the model per thread/subagent at start: Sonnet for spec-following work (ports, docs, data, audits), Opus for design, new features, hard bugs, Haiku for trivial lookups. Fable only where Pierre approved it; otherwise tell him when it would help. Project default applies only when none is picked.
 - Apply best-practice config recommendations without asking, except in hvra-litigation (discuss first).
 - Ask before commit or push in vaults. Docs-only changes to this repo: commit and merge without asking.
 - Unattended work: isolated container or VM on the external drive, no prod or push creds, red-teamed first.
